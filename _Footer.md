@@ -1,0 +1,1 @@
+![](http://www.humanite.fr/sites/default/files/legacy/taha_0.jpg)
